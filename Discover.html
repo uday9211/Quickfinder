@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>QuickFinder | Premium Discovery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  
+
+  <style>
+    :root {
+      --primary: #ff4dd8;
+      --secondary: #8f7cff;
+      --accent: #00f2ff;
+      --bg: #05050a;
+      --card-glass: rgba(255, 255, 255, 0.03);
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+      /* Animated Mesh Background */
+      background-image:
+        radial-gradient(at 0% 0%, rgba(255, 77, 216, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(143, 124, 255, 0.15) 0px, transparent 50%);
+    }
+
+    /* --- NAVIGATION --- */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: rgba(5, 5, 10, 0.6);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--primary);
+      text-decoration: none;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: #fff;
+    }
+
+    /* --- HERO --- */
+    .hero {
+      height: 40vh;
+      margin: 20px;
+      border-radius: 40px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: url('https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?q=80&w=1974') center/cover;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, transparent, var(--bg));
+    }
+
+    .hero-content h1 {
+      position: relative;
+      z-index: 2;
+      font-size: clamp(40px, 8vw, 72px);
+      font-weight: 900;
+      text-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    }
+
+    /* --- HEADER --- */
+    .section-header {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .section-header h2 {
+      font-size: 34px;
+      font-weight: 800;
+    }
+
+    #searchBox {
+      background: var(--card-glass);
+      border: 1px solid var(--border);
+      padding: 14px 25px;
+      border-radius: 40px;
+      color: #fff;
+      width: 320px;
+      outline: none;
+      transition: 0.3s;
+      backdrop-filter: blur(10px);
+    }
+
+    #searchBox:focus {
+      border-color: var(--primary);
+      width: 400px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    /* --- CATEGORY GRID --- */
+    .category-grid {
+      max-width: 1200px;
+      margin: 0 auto 60px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .category-card {
+    background: var(--card-glass);
+    border: 1px solid var(--border);
+    border-radius: 35px;
+    padding: 25px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+    .category-card:hover,
+    .category-card.active {
+      background: linear-gradient(145deg, rgba(255, 77, 216, 0.1), rgba(143, 124, 255, 0.05));
+      transform: translateY(-12px) scale(1.02);
+      border-color: var(--primary);
+      box-shadow: 0 20px 40px rgba(255, 77, 216, 0.15);
+    }
+
+    .category-card h3 {
+      font-size: 18px;
+      letter-spacing: 1px;
+      margin-top: 10px;
+    }
+
+    /* --- PROMO BANNER --- */
+    .promo-banner {
+      max-width: 1160px;
+      margin: 0 auto 60px;
+      padding: 50px;
+      background: linear-gradient(90deg, #1a0022, #05050a);
+      border-radius: 40px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .promo-banner::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -20%;
+      width: 300px;
+      height: 300px;
+      background: var(--primary);
+      filter: blur(150px);
+      opacity: 0.2;
+    }
+
+    .promo-text h3 {
+      font-size: 42px;
+      font-weight: 900;
+      margin-bottom: 15px;
+    }
+
+    .promo-text p {
+      color: #aaa;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .promo-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 15px 40px;
+      border-radius: 50px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 10px 20px rgba(255, 77, 216, 0.3);
+    }
+
+    /* --- EVENT GRID --- */
+    #eventGrid {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 35px;
+    }
+
+    .event-card {
+      background: var(--card-glass);
+      border-radius: 35px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      cursor: pointer;
+      transition: 0.4s;
+    }
+
+    .event-card:hover {
+      transform: translateY(-10px);
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .img-box {
+      position: relative;
+      height: 240px;
+      overflow: hidden;
+    }
+
+    .event-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.6s;
+    }
+
+    .event-card:hover .event-img {
+      transform: scale(1.1);
+    }
+
+    .badge {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      padding: 6px 15px;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 800;
+      border: 1px solid var(--border);
+    }
+
+    .event-info {
+      padding: 30px;
+    }
+
+    .event-info h3 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .event-info p {
+      color: #888;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    #showMoreBtn {
+      display: block;
+      margin: 80px auto;
+      padding: 18px 60px;
+      background: none;
+      border: 2px solid var(--primary);
+      color: #fff;
+      border-radius: 50px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #showMoreBtn:hover {
+      background: var(--primary);
+      box-shadow: 0 0 40px rgba(255, 77, 216, 0.4);
+    }
+
+    .loading {
+      grid-column: 1/-1;
+      text-align: center;
+      padding: 100px;
+      font-size: 20px;
+      color: var(--primary);
+      font-weight: 800;
+    }
+    /* ================= RESPONSIVE DESIGN ================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+
+  .navbar {
+    padding: 15px 25px;
+  }
+
+  .hero {
+    height: 35vh;
+    margin: 15px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  #searchBox {
+    width: 100%;
+  }
+
+  .promo-banner {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  #eventGrid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero {
+    height: 30vh;
+    border-radius: 25px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .section-header h2 {
+    font-size: 26px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+
+  .promo-banner {
+    padding: 30px 20px;
+  }
+
+  .promo-text h3 {
+    font-size: 28px;
+  }
+
+  #eventGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-info h3 {
+    font-size: 18px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+
+  .hero-content h1 {
+    font-size: 26px;
+  }
+
+  #searchBox {
+    padding: 12px 18px;
+    font-size: 14px;
+  }
+
+  .promo-text h3 {
+    font-size: 22px;
+  }
+
+  .promo-text p {
+    font-size: 14px;
+  }
+}
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Quick<span>Finder</span></a>
+   <button onclick="startListening()" id="voiceBtn" type="button">
+  🎤 Talk
+</button>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Discover <span>Experiences.</span></h1>
+    </div>
+  </section>
+
+  <div class="section-header">
+    <div>
+      <p
+        style="color: var(--primary); text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: 800;">
+        Curated for you</p>
+      <h2>Explore Categories</h2>
+    </div>
+    <input type="text" id="searchBox" placeholder="Search event, city...">
+  </div>
+
+  <div class="category-grid" id="categoryGrid"></div>
+
+  <section class="promo-banner">
+    <div class="promo-text">
+      <h3>Join the VIP Club ⚡</h3>
+      <p>Get notified about secret underground events and early-bird ticket releases.</p>
+      <button class="promo-btn">Join Now</button>
+    </div>
+    <lottie-player src="view.json" background="transparent" speed="1"
+      style="width: 200px; height: 200px;" loop autoplay></lottie-player>
+  </section>
+
+  <div id="eventGrid"></div>
+  <button id="showMoreBtn" style="display: none;">View More Events</button>
+
+  <script>
+const categoryGrid = document.getElementById("categoryGrid");
+const eventGrid = document.getElementById("eventGrid");
+const searchBox = document.getElementById("searchBox");
+const showMoreBtn = document.getElementById("showMoreBtn");
+
+let allEvents = [];
+let currentFilteredList = [];
+let visibleCount = 6;
+
+/* ================= INIT ================= */
+async function init() {
+  try {
+    const manualEvents = JSON.parse(localStorage.getItem("manualEvents")) || [];
+    const res = await fetch("events.json");
+    const data = await res.json();
+
+    allEvents = [...manualEvents, ...data.events];
+    currentFilteredList = allEvents;
+
+    renderCategories();
+    renderEvents(currentFilteredList, true);
+
+  } catch (err) {
+    allEvents = JSON.parse(localStorage.getItem("manualEvents")) || [];
+    currentFilteredList = allEvents;
+
+    renderCategories();
+    renderEvents(currentFilteredList, true);
+  }
+}
+init();
+
+/* ================= CATEGORY ================= */
+const lottieUrls = {
+  music: "https://assets9.lottiefiles.com/packages/lf20_jcikwtux.json",
+  tech: "https://assets9.lottiefiles.com/packages/lf20_hzgq1iov.json",
+  food: "https://assets9.lottiefiles.com/packages/lf20_tfb3estd.json",
+  coding: "coding.json",
+  workshop: "workshop.json",
+  business: "https://assets1.lottiefiles.com/packages/lf20_qp1q7mct.json",
+  arts: "https://assets5.lottiefiles.com/packages/lf20_kyu7xb1v.json",
+  sports: "https://assets2.lottiefiles.com/packages/lf20_0yfsb3a1.json",
+  education: "https://assets2.lottiefiles.com/packages/lf20_3rwasyjy.json",
+  health: "https://assets3.lottiefiles.com/packages/lf20_5tkzkblw.json"
+};
+
+function renderCategories() {
+  let categories = [...new Set(allEvents.map(e => e.category.toLowerCase()))];
+
+  if (!categories.includes("coding")) categories.push("coding");
+  if (!categories.includes("workshop")) categories.push("workshop");
+
+  categoryGrid.innerHTML = categories.map(cat => {
+    const count = allEvents.filter(e => e.category.toLowerCase() === cat).length;
+    const isLive = (cat === "coding" || cat === "workshop");
+
+    return `
+      <div class="category-card" onclick="filterByCat(this, '${cat}', ${isLive})">
+        <lottie-player src="${lottieUrls[cat] || lottieUrls.tech}" loop autoplay></lottie-player>
+        <h3>${cat.toUpperCase()}</h3>
+        <p style="color:var(--primary); font-weight:800; font-size:13px;">
+          ${isLive ? '🔥 LIVE' : count + ' Events'}
+        </p>
+      </div>
+    `;
+  }).join("");
+}
+
+/* ================= FILTER ================= */
+function filterByCat(el, cat, isLive) {
+  document.querySelectorAll(".category-card").forEach(c => c.classList.remove("active"));
+  el.classList.add("active");
+
+  visibleCount = 6;
+
+  if (isLive) {
+    loadExternalEvents(cat === "coding" ? "programming" : "webdev");
+  } else {
+    currentFilteredList = allEvents.filter(e => e.category.toLowerCase() === cat);
+    renderEvents(currentFilteredList, true);
+  }
+}
+
+/* ================= EVENTS ================= */
+function renderEvents(list, reset = false) {
+  if (reset) {
+    visibleCount = 6;
+    eventGrid.innerHTML = "";
+  }
+
+  const items = list.slice(0, visibleCount);
+
+  eventGrid.innerHTML = items.map(e => `
+    <div class="event-card" onclick='openDetails(${JSON.stringify(e)})'>
+      <div class="img-box">
+        <div class="badge">${e.category.toUpperCase()}</div>
+        <img src="${e.image}" class="event-img">
+      </div>
+      <div class="event-info">
+        <h3>${e.title}</h3>
+        <p>📍 ${e.city} • ${e.date}</p>
+      </div>
+    </div>
+  `).join("");
+
+  showMoreBtn.style.display = (list.length > visibleCount) ? "block" : "none";
+}
+
+showMoreBtn.onclick = () => {
+  visibleCount += 6;
+  renderEvents(currentFilteredList);
+};
+
+/* ================= LIVE EVENTS ================= */
+async function loadExternalEvents(tag) {
+  eventGrid.innerHTML = "<div class='loading'>Syncing Live Events...</div>";
+
+  try {
+    const res = await fetch(`https://dev.to/api/articles?tag=${tag}`);
+    const data = await res.json();
+
+    const formatted = data.slice(0, 10).map(e => ({
+      title: e.title,
+      city: "Global",
+      date: "LIVE",
+      image: e.cover_image || "",
+      category: "Live"
+    }));
+
+    currentFilteredList = formatted;
+    renderEvents(formatted, true);
+
+  } catch {
+    eventGrid.innerHTML = "<p>Error loading feed.</p>";
+  }
+}
+
+/* ================= SEARCH ================= */
+searchBox.oninput = () => {
+  const val = searchBox.value.toLowerCase();
+
+  currentFilteredList = allEvents.filter(e =>
+    e.title.toLowerCase().includes(val) ||
+    e.city.toLowerCase().includes(val)
+  );
+
+  renderEvents(currentFilteredList, true);
+};
+
+/* ================= DETAILS ================= */
+function openDetails(obj) {
+  localStorage.setItem("selectedEvent", JSON.stringify(obj));
+  window.location.href = "event-details.html";
+}
+console.log("Voice Ready:", isVoiceSupported());
+/* ================= 🔊 VOICE AI ================= */
+
+/* ================= 🔊 ADVANCED VOICE AI ================= */
+
+
+/* ================= 🔊 FINAL ADVANCED VOICE AI ================= */
+
+let recognition;
+let isListening = false;
+
+function isVoiceSupported(){
+  return ('webkitSpeechRecognition' in window) || ('SpeechRecognition' in window);
+}
+
+function speak(text){
+  const speech = new SpeechSynthesisUtterance(text);
+  speech.lang = "en-IN";
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(speech);
+}
+
+function initVoice(){
+
+  if(!isVoiceSupported()){
+    alert("Use Chrome browser");
+    return;
+  }
+
+  const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+  recognition = new SpeechRecognition();
+  recognition.lang = "en-IN";
+  recognition.continuous = true;
+  recognition.interimResults = false;
+
+  recognition.onstart = () => {
+    isListening = true;
+    voiceBtn.innerText = "🟢 Listening...";
+  };
+
+  recognition.onresult = async (event) => {
+    const text = event.results[event.results.length - 1][0].transcript.toLowerCase();
+
+    speak("Searching...");
+
+    try {
+      const res = await fetch("https://quickfinder-api.onrender.com/ai", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({ message: text })
+      });
+
+      const data = await res.json();
+
+      speak(data.reply || "Done");
+
+      let parsed;
+      try {
+        parsed = JSON.parse(data.reply);
+        filterFromAI(parsed);
+      } catch {}
+
+    } catch {
+      speak("Server error");
+    }
+  };
+
+  recognition.onend = () => {
+    setTimeout(() => {
+      if(recognition) recognition.start();
+    }, 800);
+  };
+}
+
+async function startListening(){
+
+  try {
+    await navigator.mediaDevices.getUserMedia({ audio: true });
+  } catch {
+    alert("Allow microphone access");
+    return;
+  }
+
+  if(!recognition){
+    initVoice();
+  }
+
+  recognition.start();
+}
+</script>
+</body>
+
+</html>

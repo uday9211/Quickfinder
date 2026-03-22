@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard | QuickFinder</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { background: #05050a; color: white; font-family: 'Inter', sans-serif; padding: 50px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        .card { background: #111; padding: 30px; border-radius: 20px; border: 1px solid #333; margin-bottom: 30px; }
+        input, textarea, select { width: 100%; padding: 12px; margin: 10px 0; background: #222; border: 1px solid #444; color: white; border-radius: 8px; }
+        .btn-add { background: #ff4dd8; color: white; border: none; padding: 15px; width: 100%; border-radius: 10px; cursor: pointer; font-weight: bold; }
+        .event-item { display: flex; justify-content: space-between; align-items: center; padding: 15px; border-bottom: 1px solid #222; }
+        .btn-delete { background: #ff4444; color: white; border: none; padding: 5px 12px; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Admin Panel</h1>
+        <a href="Discover.html" style="color: #ff4dd8; text-decoration: none;">← View Discover Page</a>
+        <div class="card">
+            <h3>Add New Event</h3>
+            <form id="addEventForm">
+                <input type="text" id="title" placeholder="Event Title" required>
+                <input type="text" id="city" placeholder="City">
+                <input type="text" id="date" placeholder="Date (e.g. Mar 25)">
+                <input type="number" id="price" placeholder="Price">
+                <input type="text" id="category" placeholder="Category (music, tech, etc.)" required>
+                <input type="text" id="image" placeholder="Image URL">
+                <textarea id="description" placeholder="Description"></textarea>
+                <button type="submit" class="btn-add">Add Event</button>
+            </form>
+        </div>
+        <div class="card">
+            <h3>Manage Events</h3>
+            <div id="adminEventList"></div>
+            <button onclick="localStorage.removeItem('manualEvents'); location.reload();" style="margin-top:20px; background:none; border:1px solid #444; color:#666; cursor:pointer; padding:5px 10px; border-radius:5px;">Clear All Manual Events</button>
+        </div>
+    </div>
+    <script>
+        const form = document.getElementById("addEventForm");
+        const list = document.getElementById("adminEventList");
+        let events = JSON.parse(localStorage.getItem("manualEvents")) || [];
+
+        function render() {
+            list.innerHTML = events.map((ev, i) => `
+                <div class="event-item">
+                    <span>${ev.title} (${ev.category})</span>
+                    <button class="btn-delete" onclick="del(${i})">Remove</button>
+                </div>
+            `).join("");
+        }
+
+        form.onsubmit = (e) => {
+            e.preventDefault();
+            const newEv = {
+                title: document.getElementById("title").value,
+                city: document.getElementById("city").value,
+                date: document.getElementById("date").value,
+                price: document.getElementById("price").value,
+                category: document.getElementById("category").value.toLowerCase(),
+                image: document.getElementById("image").value,
+                description: document.getElementById("description").value
+            };
+            events.push(newEv);
+            localStorage.setItem("manualEvents", JSON.stringify(events));
+            form.reset();
+            render();
+        };
+
+        window.del = (i) => {
+            events.splice(i, 1);
+            localStorage.setItem("manualEvents", JSON.stringify(events));
+            render();
+        };
+        render();
+    </script>
+</body>
+</html>

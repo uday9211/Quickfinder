@@ -1,0 +1,4142 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "name": "All"
+    },
+    {
+      "id": "food",
+      "name": "Food & Drink"
+    },
+    {
+      "id": "tech",
+      "name": "Technology"
+    },
+    {
+      "id": "music",
+      "name": "Music"
+    },
+    {
+      "id": "health",
+      "name": "Health & Wellness"
+    },
+    {
+      "id": "business",
+      "name": "Business"
+    },
+    {
+      "id": "education",
+      "name": "Education"
+    },
+    {
+      "id": "sports",
+      "name": "Sports"
+    },
+    {
+      "id": "arts",
+      "name": "Arts"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Tech Conference",
+      "category": "tech",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/tech1/600/400",
+      "date": "Feb 02, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Tech Conference in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Indie Music Fest",
+      "category": "music",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 678,
+      "image": "https://picsum.photos/seed/music2/600/400",
+      "date": "Feb 03, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Indie Music Fest in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Business Summit",
+      "category": "business",
+      "location": "Mumbai",
+      "city": "Mumbai",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/business3/600/400",
+      "date": "Feb 04, 2026",
+      "organizer": "business Organizer",
+      "description": "Join Business Summit in Mumbai. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Art Exhibition",
+      "category": "arts",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 1987,
+      "image": "https://picsum.photos/seed/arts4/600/400",
+      "date": "Feb 05, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Art Exhibition in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Web Bootcamp",
+      "category": "tech",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 588,
+      "image": "https://picsum.photos/seed/tech5/600/400",
+      "date": "Feb 06, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Web Bootcamp in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Cricket Match",
+      "category": "sports",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/sports6/600/400",
+      "date": "Feb 07, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Cricket Match in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "DJ Party",
+      "category": "music",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/music7/600/400",
+      "date": "Feb 08, 2026",
+      "organizer": "music Organizer",
+      "description": "Join DJ Party in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Startup Pitch",
+      "category": "tech",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 939,
+      "image": "https://picsum.photos/seed/tech8/600/400",
+      "date": "Feb 09, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Startup Pitch in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Street Food Fest",
+      "category": "food",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 337,
+      "image": "https://picsum.photos/seed/food9/600/400",
+      "date": "Feb 10, 2026",
+      "organizer": "food Organizer",
+      "description": "Join Street Food Fest in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Tech Conference",
+      "category": "tech",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 739,
+      "image": "https://picsum.photos/seed/tech10/600/400",
+      "date": "Feb 11, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Tech Conference in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Career Seminar",
+      "category": "education",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 1421,
+      "image": "https://picsum.photos/seed/education11/600/400",
+      "date": "Feb 12, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Career Seminar in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "AI Summit",
+      "category": "tech",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 745,
+      "image": "https://picsum.photos/seed/tech12/600/400",
+      "date": "Feb 13, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join AI Summit in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Career Seminar",
+      "category": "education",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 1201,
+      "image": "https://picsum.photos/seed/education13/600/400",
+      "date": "Feb 14, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Career Seminar in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Tech Conference",
+      "category": "tech",
+      "location": "Mumbai",
+      "city": "Mumbai",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/tech14/600/400",
+      "date": "Feb 15, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Tech Conference in Mumbai. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Live Concert Night",
+      "category": "music",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/music15/600/400",
+      "date": "Feb 16, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Live Concert Night in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Indie Music Fest",
+      "category": "music",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/music16/600/400",
+      "date": "Feb 17, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Indie Music Fest in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Web Bootcamp",
+      "category": "tech",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 1121,
+      "image": "https://picsum.photos/seed/tech17/600/400",
+      "date": "Feb 18, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Web Bootcamp in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Career Seminar",
+      "category": "education",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/education18/600/400",
+      "date": "Feb 19, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Career Seminar in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Networking Event",
+      "category": "business",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 1082,
+      "image": "https://picsum.photos/seed/business19/600/400",
+      "date": "Feb 20, 2026",
+      "organizer": "business Organizer",
+      "description": "Join Networking Event in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "AI Summit",
+      "category": "tech",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 651,
+      "image": "https://picsum.photos/seed/tech20/600/400",
+      "date": "Feb 21, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join AI Summit in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Football League",
+      "category": "sports",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/sports21/600/400",
+      "date": "Feb 22, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Football League in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Cricket Match",
+      "category": "sports",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 1160,
+      "image": "https://picsum.photos/seed/sports22/600/400",
+      "date": "Feb 23, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Cricket Match in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Acoustic Evening",
+      "category": "music",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 211,
+      "image": "https://picsum.photos/seed/music23/600/400",
+      "date": "Feb 24, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Acoustic Evening in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Cricket Match",
+      "category": "sports",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/sports24/600/400",
+      "date": "Feb 25, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Cricket Match in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Workshop",
+      "category": "education",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/education25/600/400",
+      "date": "Feb 26, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Workshop in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Skill Training",
+      "category": "education",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 454,
+      "image": "https://picsum.photos/seed/education26/600/400",
+      "date": "Feb 27, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Skill Training in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Indie Music Fest",
+      "category": "music",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 1825,
+      "image": "https://picsum.photos/seed/music27/600/400",
+      "date": "Feb 28, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Indie Music Fest in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Workshop",
+      "category": "education",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 576,
+      "image": "https://picsum.photos/seed/education28/600/400",
+      "date": "Feb 01, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Workshop in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Live Concert Night",
+      "category": "music",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/music29/600/400",
+      "date": "Feb 02, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Live Concert Night in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "DJ Party",
+      "category": "music",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/music30/600/400",
+      "date": "Feb 03, 2026",
+      "organizer": "music Organizer",
+      "description": "Join DJ Party in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Cricket Match",
+      "category": "sports",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 256,
+      "image": "https://picsum.photos/seed/sports31/600/400",
+      "date": "Feb 04, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Cricket Match in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Painting Class",
+      "category": "arts",
+      "location": "Mumbai",
+      "city": "Mumbai",
+      "state": "India",
+      "price": 694,
+      "image": "https://picsum.photos/seed/arts32/600/400",
+      "date": "Feb 05, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Painting Class in Mumbai. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Fitness Camp",
+      "category": "sports",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/sports33/600/400",
+      "date": "Feb 06, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Fitness Camp in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Acoustic Evening",
+      "category": "music",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/music34/600/400",
+      "date": "Feb 07, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Acoustic Evening in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Street Food Fest",
+      "category": "food",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/food35/600/400",
+      "date": "Feb 08, 2026",
+      "organizer": "food Organizer",
+      "description": "Join Street Food Fest in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Photography Workshop",
+      "category": "arts",
+      "location": "Bengaluru",
+      "city": "Bengaluru",
+      "state": "India",
+      "price": 1283,
+      "image": "https://picsum.photos/seed/arts36/600/400",
+      "date": "Feb 09, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Photography Workshop in Bengaluru. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Cricket Match",
+      "category": "sports",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/sports37/600/400",
+      "date": "Feb 10, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Cricket Match in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Cooking Class",
+      "category": "food",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/food38/600/400",
+      "date": "Feb 11, 2026",
+      "organizer": "food Organizer",
+      "description": "Join Cooking Class in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "AI Summit",
+      "category": "tech",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/tech39/600/400",
+      "date": "Feb 12, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join AI Summit in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Skill Training",
+      "category": "education",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 1892,
+      "image": "https://picsum.photos/seed/education40/600/400",
+      "date": "Feb 13, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Skill Training in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Wellness Talk",
+      "category": "health",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 1771,
+      "image": "https://picsum.photos/seed/health41/600/400",
+      "date": "Feb 14, 2026",
+      "organizer": "health Organizer",
+      "description": "Join Wellness Talk in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Startup Pitch",
+      "category": "tech",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/tech42/600/400",
+      "date": "Feb 15, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Startup Pitch in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Startup Meetup",
+      "category": "business",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 1311,
+      "image": "https://picsum.photos/seed/business43/600/400",
+      "date": "Feb 16, 2026",
+      "organizer": "business Organizer",
+      "description": "Join Startup Meetup in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Art Exhibition",
+      "category": "arts",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/arts44/600/400",
+      "date": "Feb 17, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Art Exhibition in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Web Bootcamp",
+      "category": "tech",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 636,
+      "image": "https://picsum.photos/seed/tech45/600/400",
+      "date": "Feb 18, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Web Bootcamp in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Painting Class",
+      "category": "arts",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 1206,
+      "image": "https://picsum.photos/seed/arts46/600/400",
+      "date": "Feb 19, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Painting Class in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Art Exhibition",
+      "category": "arts",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 1057,
+      "image": "https://picsum.photos/seed/arts47/600/400",
+      "date": "Feb 20, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Art Exhibition in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Startup Meetup",
+      "category": "business",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/business48/600/400",
+      "date": "Feb 21, 2026",
+      "organizer": "business Organizer",
+      "description": "Join Startup Meetup in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Startup Meetup",
+      "category": "business",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/business49/600/400",
+      "date": "Feb 22, 2026",
+      "organizer": "business Organizer",
+      "description": "Join Startup Meetup in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Painting Class",
+      "category": "arts",
+      "location": "Bengaluru",
+      "city": "Bengaluru",
+      "state": "India",
+      "price": 1007,
+      "image": "https://picsum.photos/seed/arts50/600/400",
+      "date": "Feb 23, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Painting Class in Bengaluru. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Painting Class",
+      "category": "arts",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 1632,
+      "image": "https://picsum.photos/seed/arts51/600/400",
+      "date": "Feb 24, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Painting Class in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "Live Concert Night",
+      "category": "music",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/music52/600/400",
+      "date": "Feb 25, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Live Concert Night in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "title": "Wellness Talk",
+      "category": "health",
+      "location": "Mumbai",
+      "city": "Mumbai",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/health53/600/400",
+      "date": "Feb 26, 2026",
+      "organizer": "health Organizer",
+      "description": "Join Wellness Talk in Mumbai. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "Skill Training",
+      "category": "education",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 1177,
+      "image": "https://picsum.photos/seed/education54/600/400",
+      "date": "Feb 27, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Skill Training in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Networking Event",
+      "category": "business",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 990,
+      "image": "https://picsum.photos/seed/business55/600/400",
+      "date": "Feb 28, 2026",
+      "organizer": "business Organizer",
+      "description": "Join Networking Event in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "Career Seminar",
+      "category": "education",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/education56/600/400",
+      "date": "Feb 01, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Career Seminar in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Cooking Class",
+      "category": "food",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 902,
+      "image": "https://picsum.photos/seed/food57/600/400",
+      "date": "Feb 02, 2026",
+      "organizer": "food Organizer",
+      "description": "Join Cooking Class in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "Meditation Session",
+      "category": "health",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 1956,
+      "image": "https://picsum.photos/seed/health58/600/400",
+      "date": "Feb 03, 2026",
+      "organizer": "health Organizer",
+      "description": "Join Meditation Session in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Wellness Talk",
+      "category": "health",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/health59/600/400",
+      "date": "Feb 04, 2026",
+      "organizer": "health Organizer",
+      "description": "Join Wellness Talk in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Art Exhibition",
+      "category": "arts",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/arts60/600/400",
+      "date": "Feb 05, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Art Exhibition in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "title": "Acoustic Evening",
+      "category": "music",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/music61/600/400",
+      "date": "Feb 06, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Acoustic Evening in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "title": "Painting Class",
+      "category": "arts",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 1318,
+      "image": "https://picsum.photos/seed/arts62/600/400",
+      "date": "Feb 07, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Painting Class in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Workshop",
+      "category": "education",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/education63/600/400",
+      "date": "Feb 08, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Workshop in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "title": "Web Bootcamp",
+      "category": "tech",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/tech64/600/400",
+      "date": "Feb 09, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Web Bootcamp in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "title": "Football League",
+      "category": "sports",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/sports65/600/400",
+      "date": "Feb 10, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Football League in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "title": "Web Bootcamp",
+      "category": "tech",
+      "location": "Mumbai",
+      "city": "Mumbai",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/tech66/600/400",
+      "date": "Feb 11, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Web Bootcamp in Mumbai. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Fitness Camp",
+      "category": "sports",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 1646,
+      "image": "https://picsum.photos/seed/sports67/600/400",
+      "date": "Feb 12, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Fitness Camp in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "Workshop",
+      "category": "education",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 1205,
+      "image": "https://picsum.photos/seed/education68/600/400",
+      "date": "Feb 13, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Workshop in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "title": "Skill Training",
+      "category": "education",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/education69/600/400",
+      "date": "Feb 14, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Skill Training in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "Cooking Class",
+      "category": "food",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 421,
+      "image": "https://picsum.photos/seed/food70/600/400",
+      "date": "Feb 15, 2026",
+      "organizer": "food Organizer",
+      "description": "Join Cooking Class in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Meditation Session",
+      "category": "health",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 716,
+      "image": "https://picsum.photos/seed/health71/600/400",
+      "date": "Feb 16, 2026",
+      "organizer": "health Organizer",
+      "description": "Join Meditation Session in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Career Seminar",
+      "category": "education",
+      "location": "Bengaluru",
+      "city": "Bengaluru",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/education72/600/400",
+      "date": "Feb 17, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Career Seminar in Bengaluru. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Meditation Session",
+      "category": "health",
+      "location": "Bengaluru",
+      "city": "Bengaluru",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/health73/600/400",
+      "date": "Feb 18, 2026",
+      "organizer": "health Organizer",
+      "description": "Join Meditation Session in Bengaluru. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "Workshop",
+      "category": "education",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 480,
+      "image": "https://picsum.photos/seed/education74/600/400",
+      "date": "Feb 19, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Workshop in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "title": "Food Festival",
+      "category": "food",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 1096,
+      "image": "https://picsum.photos/seed/food75/600/400",
+      "date": "Feb 20, 2026",
+      "organizer": "food Organizer",
+      "description": "Join Food Festival in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "title": "Street Food Fest",
+      "category": "food",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 1616,
+      "image": "https://picsum.photos/seed/food76/600/400",
+      "date": "Feb 21, 2026",
+      "organizer": "food Organizer",
+      "description": "Join Street Food Fest in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Football League",
+      "category": "sports",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/sports77/600/400",
+      "date": "Feb 22, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Football League in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "title": "Skill Training",
+      "category": "education",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/education78/600/400",
+      "date": "Feb 23, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Skill Training in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "title": "Business Summit",
+      "category": "business",
+      "location": "Jaipur",
+      "city": "Jaipur",
+      "state": "India",
+      "price": 1171,
+      "image": "https://picsum.photos/seed/business79/600/400",
+      "date": "Feb 24, 2026",
+      "organizer": "business Organizer",
+      "description": "Join Business Summit in Jaipur. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "title": "Workshop",
+      "category": "education",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 1299,
+      "image": "https://picsum.photos/seed/education80/600/400",
+      "date": "Feb 25, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Workshop in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "title": "Street Food Fest",
+      "category": "food",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/food81/600/400",
+      "date": "Feb 26, 2026",
+      "organizer": "food Organizer",
+      "description": "Join Street Food Fest in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "title": "Skill Training",
+      "category": "education",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/education82/600/400",
+      "date": "Feb 27, 2026",
+      "organizer": "education Organizer",
+      "description": "Join Skill Training in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Networking Event",
+      "category": "business",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 68,
+      "image": "https://picsum.photos/seed/business83/600/400",
+      "date": "Feb 28, 2026",
+      "organizer": "business Organizer",
+      "description": "Join Networking Event in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "title": "Indie Music Fest",
+      "category": "music",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 1141,
+      "image": "https://picsum.photos/seed/music84/600/400",
+      "date": "Feb 01, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Indie Music Fest in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "title": "AI Summit",
+      "category": "tech",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 1745,
+      "image": "https://picsum.photos/seed/tech85/600/400",
+      "date": "Feb 02, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join AI Summit in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "title": "Live Concert Night",
+      "category": "music",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 1730,
+      "image": "https://picsum.photos/seed/music86/600/400",
+      "date": "Feb 03, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Live Concert Night in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "title": "Tech Conference",
+      "category": "tech",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 1400,
+      "image": "https://picsum.photos/seed/tech87/600/400",
+      "date": "Feb 04, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Tech Conference in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "title": "Networking Event",
+      "category": "business",
+      "location": "Lucknow",
+      "city": "Lucknow",
+      "state": "India",
+      "price": 1428,
+      "image": "https://picsum.photos/seed/business88/600/400",
+      "date": "Feb 05, 2026",
+      "organizer": "business Organizer",
+      "description": "Join Networking Event in Lucknow. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "title": "Art Exhibition",
+      "category": "arts",
+      "location": "Mumbai",
+      "city": "Mumbai",
+      "state": "India",
+      "price": 1828,
+      "image": "https://picsum.photos/seed/arts89/600/400",
+      "date": "Feb 06, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Art Exhibition in Mumbai. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "title": "Cooking Class",
+      "category": "food",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 164,
+      "image": "https://picsum.photos/seed/food90/600/400",
+      "date": "Feb 07, 2026",
+      "organizer": "food Organizer",
+      "description": "Join Cooking Class in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Indie Music Fest",
+      "category": "music",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 1835,
+      "image": "https://picsum.photos/seed/music91/600/400",
+      "date": "Feb 08, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Indie Music Fest in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "title": "Live Concert Night",
+      "category": "music",
+      "location": "Bengaluru",
+      "city": "Bengaluru",
+      "state": "India",
+      "price": 1161,
+      "image": "https://picsum.photos/seed/music92/600/400",
+      "date": "Feb 09, 2026",
+      "organizer": "music Organizer",
+      "description": "Join Live Concert Night in Bengaluru. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "title": "Tech Conference",
+      "category": "tech",
+      "location": "Bengaluru",
+      "city": "Bengaluru",
+      "state": "India",
+      "price": 563,
+      "image": "https://picsum.photos/seed/tech93/600/400",
+      "date": "Feb 10, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Tech Conference in Bengaluru. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "title": "Photography Workshop",
+      "category": "arts",
+      "location": "Bengaluru",
+      "city": "Bengaluru",
+      "state": "India",
+      "price": 271,
+      "image": "https://picsum.photos/seed/arts94/600/400",
+      "date": "Feb 11, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Photography Workshop in Bengaluru. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "title": "Street Food Fest",
+      "category": "food",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 633,
+      "image": "https://picsum.photos/seed/food95/600/400",
+      "date": "Feb 12, 2026",
+      "organizer": "food Organizer",
+      "description": "Join Street Food Fest in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "title": "Tech Conference",
+      "category": "tech",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 1287,
+      "image": "https://picsum.photos/seed/tech96/600/400",
+      "date": "Feb 13, 2026",
+      "organizer": "tech Organizer",
+      "description": "Join Tech Conference in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "title": "Painting Class",
+      "category": "arts",
+      "location": "Delhi",
+      "city": "Delhi",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/arts97/600/400",
+      "date": "Feb 14, 2026",
+      "organizer": "arts Organizer",
+      "description": "Join Painting Class in Delhi. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "title": "Cricket Match",
+      "category": "sports",
+      "location": "Pune",
+      "city": "Pune",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/sports98/600/400",
+      "date": "Feb 15, 2026",
+      "organizer": "sports Organizer",
+      "description": "Join Cricket Match in Pune. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "title": "Startup Meetup",
+      "category": "business",
+      "location": "Kolkata",
+      "city": "Kolkata",
+      "state": "India",
+      "price": 1847,
+      "image": "https://picsum.photos/seed/business99/600/400",
+      "date": "Feb 16, 2026",
+      "organizer": "business Organizer",
+      "description": "Join Startup Meetup in Kolkata. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Yoga Camp",
+      "category": "health",
+      "location": "Hyderabad",
+      "city": "Hyderabad",
+      "state": "India",
+      "price": 0,
+      "image": "https://picsum.photos/seed/health100/600/400",
+      "date": "Feb 17, 2026",
+      "organizer": "health Organizer",
+      "description": "Join Yoga Camp in Hyderabad. Amazing experience awaits.",
+      "agenda": [
+        {
+          "time": "09:30 AM",
+          "activity": "Registration"
+        },
+        {
+          "time": "10:00 AM",
+          "activity": "Main Session"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Networking"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "John Doe",
+          "role": "Expert Speaker",
+          "image": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      ],
+      "comments": [
+        {
+          "user": "User",
+          "message": "Great event!",
+          "rating": 5
+        }
+      ]
+    }
+  ]
+}

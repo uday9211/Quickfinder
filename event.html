@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event Details</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:sans-serif;
+  background:#0a0a12;
+  color:#fff;
+}
+
+.container{
+  max-width:800px;
+  margin:40px auto;
+  background:#1c1c28;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 20px 60px rgba(0,0,0,0.5);
+}
+
+img{width:100%;height:300px;object-fit:cover;}
+
+.content{padding:20px;}
+
+button{
+  padding:12px 20px;
+  border:none;
+  background:#ff4dd8;
+  color:#fff;
+  border-radius:20px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <img id="img">
+  <div class="content">
+    <h2 id="title"></h2>
+    <p id="city"></p>
+    <p id="date"></p>
+    <button>Book Now</button>
+  </div>
+</div>
+
+<script>
+let e=JSON.parse(localStorage.getItem("event"));
+
+document.getElementById("img").src=e.image;
+document.getElementById("title").innerText=e.title;
+document.getElementById("city").innerText=e.city;
+document.getElementById("date").innerText=e.date;
+</script>
+
+</body>
+</html>
